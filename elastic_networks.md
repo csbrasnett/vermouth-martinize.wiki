@@ -70,9 +70,7 @@ p = decay power  (-ep)
 
 ### Combining parameters
 
-
-![](/Users/chrisbrasnett/Documents/GitHub/vermouth-martinize.wiki/elastic_examples.png)
-
+![](https://github.com/csbrasnett/vermouth-martinize/wiki/elastic_examples.png)
 
 Here we see several examples of how the strength of elastic network harmonic bonds can be tuned.
 
